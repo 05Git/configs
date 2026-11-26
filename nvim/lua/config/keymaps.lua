@@ -23,6 +23,10 @@ map("n", "grT", vim.lsp.buf.typehierarchy, { desc = "LSP Type-Hierarchy" })
 map("n", "grS", vim.lsp.buf.workspace_symbol, { desc = "LSP Workspace Symbols" })
 map("n", "grD", vim.lsp.buf.workspace_diagnostics, { desc = "LSP Workspace Diagnostics" })
 
+-- Gitsigns
+map("n", "<Leader>gh", ":Gitsigns preview_hunk<CR>", { desc = "Preview hunk" })
+map("n", "<Leader>gH", ":Gitsigns preview_hunk_inline<CR>", { desc = "Preview hunk inline" })
+
 -- Move selected lines up/down in visual mode
 map("v", "J", ":m '>+1<CR>gv=gv")
 map("v", "K", ":m '<-2<CR>gv=gv")
