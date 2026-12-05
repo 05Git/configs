@@ -1,0 +1,14 @@
+{
+    "header guard": {
+        "prefix": "hguard",
+        "body": [
+            "#ifndef ${1:HEADER_H}",
+            "#define ${1:HEADER_H}",
+            "",
+            "$0",
+            "",
+            "#endif // ${1:HEADER_H}"
+        ],
+        "desc": "Header guard"
+    }
+}
