@@ -1,17 +1,17 @@
 {
-	"c_header_boilerplate": {
-		"prefix": "ifnd",
+	"c_header_guard": {
+		"prefix": "hguard",
 		"body": [
 			"#ifndef ${1:PLACEHOLDER_H}",
 			"#define ${1:PLACEHOLDER_H}",
 			"",
 			"$0",
 			"",
-			"#endif"
+			"#endif // ${1:PLACEHOLDER_H}"
 		]
 	},
 	"struct_boilerplate": {
-		"prefix": "typd~",
+		"prefix": "tdstruct",
 		"body": [
 			"typedef struct {",
 			"    $0",
@@ -19,7 +19,7 @@
 		]
 	},
 	"typedef_boilerplate": {
-		"prefix": "typd",
+		"prefix": "tdbp",
 		"body": [
 			"typedef ${1:placeholder} {",
 			"    $0",
