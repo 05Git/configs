@@ -9,6 +9,8 @@ map("n", "<Leader>ep", function()
   require("mini.files").open(vim.fn.getcwd(), true)
 end, { desc = "Open current pwd w/mini.files" })
 
+map("n", "<Leader>w", ":w<CR>", { desc = "Save buffer", silent = true })
+
 map("n", "<Leader>bd", ":bd<CR>", { desc = "Delete buffer", silent = true })
 map("n", "<Leader>tn", ":tabnew<CR>", { desc = "Open new tab", silent = true })
 map("n", "<Leader>tc", ":tabclose<CR>", { desc = "Close tab", silent = true })
