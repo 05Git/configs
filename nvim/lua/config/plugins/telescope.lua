@@ -1,7 +1,11 @@
+local getOS = require("config.utils").getOS
+local win_build_cmd =
+  "cmake -S. -Bbuild -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release --target install"
+local default_build_cmd = "make"
 return {
   {
     "nvim-telescope/telescope-fzf-native.nvim",
-    build = "make",
+    build = (getOS.getName() == "Windows") and win_build_cmd or default_build_cmd,
   },
   {
     "nvim-telescope/telescope.nvim",
