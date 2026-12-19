@@ -1,9 +1,18 @@
 [env]
 FOO = "bar"
+appdata = "C:\\Users\\Razer\\AppData\\Local"
+zellijrc = "C:\\Users\\Razer\\AppData\\Roaming\\Zellij"
+nvimrc = "C:\\Users\\Razer\\AppData\\Local\\nvim"
+alacrittyrc = "C:\\Users\\Razer\\AppData\\Roaming\\alacritty"
+[general]
+working_directory = "D:\\"
+[terminal.shell]
+program = "pwsh"
+args = ["-NoLogo"]
 [window]
-dimensions = { columns = 210, lines = 57 }
-position = { x = 100, y = 40 }
-padding = { x = 5, y = 5 }
+dimensions = { columns = 226, lines = 59 }
+position = { x = 30, y = 20 }
+padding = { x = 8, y = 0 }
 decorations = "Full"
 opacity = 1
 startup_mode = "Windowed"

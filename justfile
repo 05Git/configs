@@ -4,7 +4,7 @@ update-nvim path=ad_local:
     cp -r nvim/ "{{path}}"
 
 update-alalcritty path=ad_roam:
-    cp -r alacritty/ "{{path}}"
+    cp alacritty/alacritty.toml.windows "{{path}}/alacritty/alacritty.toml"
 
 update-zellij path=ad_local:
     cp -r zellij/ "{{path}}"
