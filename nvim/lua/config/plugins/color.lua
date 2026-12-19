@@ -1,3 +1,6 @@
+local getOS = require("config.utils").getOS
+local win_color = "mocha"
+local default_color = "frappe"
 return {
   {
     "catppuccin/nvim",
@@ -6,7 +9,7 @@ return {
     priority = 1000,
     config = function()
       require("catppuccin").setup({
-        flavour = "frappe", -- latte = light, frappe/macchiato/mocha = dark
+        flavour = (getOS.getName() == "Windows") and win_color or default_color, -- latte = light, frappe/macchiato/mocha = dark
         no_italic = true, -- annnoying to look at
         integrations = {
           nvimtree = true,
