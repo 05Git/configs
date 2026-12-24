@@ -1,0 +1,36 @@
+[env]
+FOO = "bar"
+appdata = "C:\\Users\\Razer\\AppData\\Local"
+zellijrc = "C:\\Users\\Razer\\AppData\\Roaming\\Zellij"
+nvimrc = "C:\\Users\\Razer\\AppData\\Local\\nvim"
+alacrittyrc = "C:\\Users\\Razer\\AppData\\Roaming\\alacritty"
+[general]
+working_directory = "D:\\"
+[terminal.shell]
+program = "pwsh"
+args = ["-NoLogo"]
+[window]
+dimensions = { columns = 226, lines = 59 }
+position = { x = 30, y = 20 }
+padding = { x = 8, y = 0 }
+decorations = "Full"
+opacity = 1
+startup_mode = "Windowed"
+[font]
+normal = { family = "0xProto Nerd Font", style = "Regular" }
+[colors]
+primary = { foreground = "#d8d8d8", background = "#211a40" }
+cursor = { text = "CellBackground", cursor = "CellForeground" }
+vi_mode_cursor = { text = "CellBackground", cursor = "CellForeground" }
+transparent_background_colors = true
+draw_bold_text_with_bright_colors = true
+[cursor]
+style = { shape = "Block", blinking = "On" }
+vi_mode_style = { shape = "Block", blinking = "On" }
+thickness = 0.5
+[mouse]
+hide_when_typing = true
+[keyboard]
+bindings = [
+    { key = "W", mods = "Control|Shift", action = "Quit" },
+]
