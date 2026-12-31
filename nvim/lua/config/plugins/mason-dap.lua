@@ -167,7 +167,7 @@ return {
       vscode.load_launchjs(nil, {
         -- map launch.json "type" values to dap adapter names
         node2 = { "javascript", "typescript" },
-        python = { "python" },
+        python = { "debugpy" },
         codelldb = { "c", "cpp", "rust" },
       })
 
